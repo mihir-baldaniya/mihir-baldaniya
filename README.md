@@ -21,13 +21,13 @@ JavaScript | React.js | HTML5 | CSS3 | Tailwind CSS
 Node.js | Express.js | REST APIs
 
 ### Database
-MongoDB
+MongoDB , MySql
 
 ### Tools & Technologies
 Git | GitHub | VS Code | Postman | REST APIs
 
 ### AI & Development
-Generative AI | AI-Assisted Development | ChatGPT | Claude | Google Gemini | Cursor AI | GitHub Copilot | Claude Code | OpenAI Codex | Prompt Engineering | OpenAI API
+Generative AI | AI-Assisted Development | ChatGPT | Claude | Google Gemini | Cursor AI | GitHub Copilot | Claude Code | OpenAI Codex | Prompt Engineering | OpenAI API |
 ---
 
 ## 🔹 Featured Projects
