@@ -1,56 +1,115 @@
 # Hi, I'm Mihir Baldaniya 👋
 
-### Full Stack Developer | MERN Stack | AI Enthusiast
+### Full Stack Developer | MERN Stack Developer | AI Enthusiast
 
-I'm a Full Stack Developer passionate about building modern, responsive, and user-friendly web applications.
+I'm a Full Stack Developer with professional experience in building, developing, and maintaining modern web applications using the MERN stack.
 
-I work with JavaScript, React.js, Node.js, Express.js, MongoDB, and Tailwind CSS, with a focus on creating practical, scalable, and maintainable web solutions.
+Currently working as a **MERN Stack Developer at Karon Infotec**, where I work on backend development, RESTful API design, database management, authentication, third-party integrations, and responsive frontend development.
 
-I'm continuously improving my development and problem-solving skills through real-world projects, debugging, learning new technologies, and exploring modern development practices.
+My primary technologies include JavaScript, React.js, Node.js, Express.js, and MongoDB. I enjoy solving real-world development problems, writing maintainable code, and building scalable web applications.
 
-I also explore AI and Generative AI tools such as ChatGPT, Gemini, and Claude to improve development workflows and experiment with smarter solutions.
+Alongside development, I'm passionate about exploring Generative AI, AI-assisted development tools, and emerging technologies to improve development workflows and create smarter digital solutions.
 
 ---
 
-## 🚀 Tech Stack
+## 🚀 Tech Stack & Skills
 
-### Frontend
-JavaScript | React.js | HTML5 | CSS3 | Tailwind CSS
+### 💻 Frontend Development
+JavaScript (ES6+) | React.js | HTML5 | CSS3 | Tailwind CSS | Bootstrap | React Router | React Hooks
 
-### Backend
-Node.js | Express.js | REST APIs
+### ⚙️ Backend Development
+Node.js | Express.js | RESTful APIs | Third-Party API Integration | Middleware | Error Handling
 
-### Database
-MongoDB , MySql 
+### 🗄️ Database & Data Management
+MongoDB | Mongoose | MySQL | Database Schema Design | Indexing | Query Optimization
 
-### Tools & Technologies
-Git | GitHub | VS Code | Postman 
+### 🔐 Authentication & Security
+JWT Authentication | Authorization | Role-Based Access Control (RBAC) | bcrypt | Input Validation | Rate Limiting
 
-### AI & Development
-Generative AI | AI-Assisted Development | ChatGPT | Claude| Cursor AI | GitHub Copilot | Prompt Engineering |
+### 🔧 Tools & Technologies
+Git | GitHub | Postman | VS Code | Socket.io
+
+### 💡 Programming Languages
+JavaScript | C | Java (Basic)
+
+### 🤖 AI & Development Tools
+Generative AI | AI-Assisted Development | Prompt Engineering | ChatGPT | Gemini | Claude | Cursor AI | GitHub Copilot
+
+---
+
+## 💼 Professional Experience
+
+### MERN Stack Developer
+**Karon Infotec | Surat, Gujarat**
+`June 2026 – Present`
+
+- Developed, tested, and maintained web applications using the MERN stack.
+- Designed and implemented RESTful APIs using Node.js and Express.js.
+- Designed MongoDB schemas using Mongoose and optimized database queries.
+- Implemented JWT-based authentication and authorization with role-based access control.
+- Integrated third-party APIs into backend services.
+- Developed responsive and reusable UI components using React.js.
+- Debugged and improved existing systems while following code quality and security practices.
+- Collaborated with UI/UX designers, QA teams, and project managers.
+- Used Git for version control and participated in code reviews.
+
+### Frontend Developer Intern
+**IT Hub Software Solutions | Bhavnagar, Gujarat**
+`January 2026 – May 2026`
+
+- Developed a responsive multi-page school website using HTML, CSS, and JavaScript.
+- Created reusable UI sections and implemented a contact form.
+- Focused on responsive layouts and user-friendly design.
+
 ---
 
 ## 🔹 Featured Projects
 
+### 🛒 E-Commerce Backend API
+
+**Tech:** Node.js | Express.js | MongoDB | Mongoose | JWT | REST APIs
+
+- Developed a RESTful backend for an online store.
+- Implemented user registration, login, products, cart, and order management.
+- Integrated JWT authentication and bcrypt password hashing.
+- Implemented role-based access control for USER and ADMIN roles.
+- Designed database schemas with category filtering, search, and pagination.
+- Added input validation, centralized error handling, and rate limiting.
+
+### 💬 Real-Time Chat Application (MERN)
+
+**Tech:** MongoDB | Express.js | React.js | Node.js | Socket.io | JWT
+
+- Built a real-time one-to-one and group chat application.
+- Integrated Socket.io for real-time messaging.
+- Implemented JWT authentication and protected API routes.
+- Stored persistent message history using MongoDB.
+- Designed optimized message and conversation schemas.
+- Developed a responsive React.js interface with online status functionality.
+
 ### 🏠 Real Estate Web Application
 
-A modern real estate web application focused on presenting property information through a clean and responsive user interface.
+**Tech:** React.js | JavaScript | HTML5 | CSS3
 
-**Features:**
-- Property listings
-- Responsive UI
-- Navigation
-- Property information
-- Interactive frontend components
+- Developed a modern real estate web application.
+- Created responsive property listing interfaces.
+- Implemented property information sections and navigation.
+- Built interactive and reusable frontend components.
 
-**Tech:** React.js | JavaScript | HTML | CSS
+### 🤖 AlmaAI – AI Companion Landing Page
+
+**Tech:** React.js | JavaScript | Tailwind CSS
+
+- Developed a modern and responsive AI companion landing page.
+- Created reusable React components for navigation, hero, features, and app showcase.
+- Focused on modern UI design and responsive layouts.
 
 ---
 
-## 🎯 Currently Learning
+## 🎯 Currently Learning & Exploring
 
 - Three.js & 3D Web Development
-- React Three Fiber & Drei — Interactive 3D experiences
+- React Three Fiber & Drei
 - WebGL & Real-Time 3D Rendering
 - GSAP & Advanced Web Animations
 - Framer Motion & Micro-Interactions
@@ -66,13 +125,13 @@ A modern real estate web application focused on presenting property information 
 
 ## 💡 What I Enjoy
 
-💻 Building web applications  
+💻 Building modern web applications  
 🧠 Solving development problems  
 🤖 Exploring AI & Generative AI  
 📚 Learning new technologies  
-📸 Photography & creative work 
-🎥 content creation
-🚀 Turning ideas into real-world products
+📸 Photography & creative work  
+🎥 Content creation  
+🚀 Turning ideas into real-world products  
 
 ---
 
@@ -80,19 +139,21 @@ A modern real estate web application focused on presenting property information 
 
 > **Learn → Build → Debug → Improve → Repeat**
 
-I believe that becoming a better developer is a continuous process. Every project, bug, and new technology is an opportunity to learn something new.
+I believe becoming a better developer is a continuous journey. Every project, challenge, and bug is an opportunity to learn, improve, and build something better.
 
 ---
 
-## 📫 Connect With Me
+## 📫 Let's Connect
 
-🌐 **Portfolio:** https://mihirbaldaniya.site/
+🌐 **Portfolio:** [mihirbaldaniya.site](https://mihirbaldaniya.site/)
 
-💼 **LinkedIn:** www.linkedin.com/in/mihirbaldaniyaofficial
+💼 **LinkedIn:** [Mihir Baldaniya](https://www.linkedin.com/in/mihirbaldaniyaofficial/)
 
-🐙 **GitHub:** https://github.com/mihir-baldaniya
+🐙 **GitHub:** [mihir-baldaniya](https://github.com/mihir-baldaniya)
 
-📧 **Email:** mihir.baldaniya23@gmail.com
+📧 **Email:** mihir.baldaniya@gmail.com
+
+📍 **Location:** Surat, Gujarat, India
 
 ---
 
