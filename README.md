@@ -7,8 +7,7 @@ I build scalable, maintainable web applications with the **MERN stack**. Current
 [Portfolio](https://mihirbaldaniya.site/) • [LinkedIn](https://www.linkedin.com/in/mihirbaldaniyaofficial/) • [GitHub](https://github.com/mihir-baldaniya) • [Email](mailto:mihir.baldaniya@gmail.com) • 📍 Surat, Gujarat, India
 
 ## 🚀 Skills
-
-| Area | Skills |
+| Skills |
 |---|---|
 | **Frontend** | JavaScript (ES6+), React.js, React Router, React Hooks, HTML5, CSS3, Tailwind CSS, Bootstrap |
 | **Backend** | Node.js, Express.js, REST APIs, Third-Party Integrations, Middleware, Error Handling, Socket.io |
